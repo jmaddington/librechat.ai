@@ -1,4 +1,6 @@
 export default {
   index: 'Intro',
-  flux: 'Flux',
+  openweather: "OpenWeather",
+  flux: "Flux",
+  todo: "Todo"
 }

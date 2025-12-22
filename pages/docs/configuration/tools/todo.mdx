@@ -1,0 +1,35 @@
+---
+title: ✅ Todo
+description: Manage a todo list with the Todo tool
+---
+
+# Todo Tool
+
+The Todo tool allows you to manage a todo list directly within your conversation. It supports adding, updating, removing, and listing tasks, with support for up to 2 levels of nesting (parent/child tasks). The todo list is saved per conversation.
+
+## Features
+
+-   **Add Tasks**: Create new tasks with a title and optional description.
+-   **Nested Tasks**: Create subtasks by specifying a parent task ID (up to 2 levels).
+-   **Update Tasks**: Modify task details (title, description, completion status).
+-   **Remove Tasks**: Delete tasks and their subtasks.
+-   **List Tasks**: View all tasks in the current conversation.
+-   **Persistence**: Todo lists are automatically saved and associated with the current conversation.
+
+## Configuration
+
+The Todo tool does not require any external API keys or configuration. It uses the local file system to store todo lists.
+
+## Usage
+
+You can ask the agent to perform actions like:
+
+-   "Add a task to buy groceries."
+-   "Add a subtask 'Apples' to the 'Buy groceries' task."
+-   "Mark the 'Buy groceries' task as complete."
+-   "Show my todo list."
+-   "Remove the task 'Buy groceries'."
+
+## Data Storage
+
+Todo lists are stored as JSON files in the `api/app/data/todos` directory, named by the conversation ID.
