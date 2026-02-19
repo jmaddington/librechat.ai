@@ -42,7 +42,7 @@
     "@vidstack/react": "^0.6.15",
     "ace-builds": "^1.43.5",
     "ai": "^5.0.107",
-    "ajv": "^8.13.0",
+    "ajv": "^8.18.0",
     "autoprefixer": "^10.4.19",
     "axios": "^1.13.2",
     "class-variance-authority": "^0.7.0",
